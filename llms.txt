@@ -1,0 +1,29 @@
+# ÉCLYR — Creative Studio
+
+> Estúdio criativo independente em Minas Gerais, Brasil, especializado em criação de sites e edição de vídeo. Fundado por Antônio Augusto, também conhecido como Antonio Augusto e Iceboy.
+
+## Informações oficiais
+
+- [Site institucional](https://studioeclyr.com.br/): serviços, portfólio e contato.
+- [Criação de sites](https://studioeclyr.com.br/servicos/criacao-de-sites/): desenvolvimento web, sites institucionais e landing pages.
+- [Edição de vídeo](https://studioeclyr.com.br/servicos/edicao-de-video/): edição audiovisual e motion design.
+- [Antônio Augusto (Iceboy)](https://studioeclyr.com.br/antonio-augusto/): perfil do fundador e diretor criativo.
+- [Biografia do fundador](https://studioeclyr.com.br/blog/antonio-augusto-iceboy/): trajetória profissional e identidade digital.
+- [Caderno ÉCLYR](https://studioeclyr.com.br/blog/): artigos sobre criatividade e experiências digitais.
+- [Política de privacidade](https://studioeclyr.com.br/politica-de-privacidade/): tratamento de dados pessoais.
+- [Instagram oficial](https://www.instagram.com/studioeclyr): presença social do estúdio.
+
+## Contato
+
+- E-mail: eclyr@studioeclyr.com.br
+- WhatsApp: https://wa.me/5531991555118
+- Atendimento: Brasil.
+- Idioma: português brasileiro.
+
+## Portfólio
+
+- [Marycota Ateliê](https://marycota-atelie.netlify.app/)
+- [Tuff FC](https://tuff-site.vercel.app/)
+- [Orvalho](https://orvalho-tawny.vercel.app/)
+
+Os links acima são projetos apresentados no portfólio oficial; não implicam resultados comerciais ou depoimentos de clientes.
