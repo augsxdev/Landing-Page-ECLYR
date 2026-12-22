@@ -2,13 +2,15 @@
 
 Site institucional do estúdio criativo ÉCLYR.
 
-**Motion design · Web design · Branding**
+**Edição de vídeo · Criação de sites**
 
-Site: [eclyr.netlify.app](https://eclyr.netlify.app)
+Site: [studioeclyr.com.br](https://studioeclyr.com.br)
 
 ## Estrutura
 
 - `index.html`: página inicial, metadados de busca e dados estruturados.
+- `servicos/`: páginas públicas de criação de sites e edição de vídeo.
+- `antonio-augusto/`: perfil do fundador, também conhecido como Iceboy.
 - `blog/`: página do blog e artigos com SEO e dados estruturados.
 - `politica-de-privacidade/`: política de privacidade.
 - `404.html`: página para endereços não encontrados.
