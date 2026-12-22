@@ -132,3 +132,12 @@
   .hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.1),transparent 18%,transparent 82%,rgba(0,0,0,.16))}
   .hero-mobile-copy{width:1px;height:1px;clip:rect(0 0 0 0);overflow:hidden;white-space:nowrap;left:0;right:auto;bottom:auto}
 }
+
+/* Complementos editoriais: novos artigos e navegação de serviços. */
+.journal-portrait{max-width:48rem;margin:clamp(2rem,5vw,5rem) auto 0;padding:0 var(--gutter)}
+.journal-portrait img{display:block;width:100%;max-height:75svh;object-fit:contain;background:var(--black)}
+.journal-portrait figcaption{margin-top:.7rem;font-size:.72rem;line-height:1.5}
+.journal-card-portrait{display:block;width:min(100%,15rem);height:auto;margin-top:1rem}
+.seo-nav{display:flex;flex-wrap:wrap;gap:1rem 1.5rem}
+.seo-inline-link{display:inline-block;margin-top:1rem;text-decoration:underline;text-underline-offset:.25em;font-weight:600;line-height:1.5}
+.founder-seo-links{display:flex;flex-wrap:wrap;gap:0 1rem}
